@@ -1,7 +1,5 @@
 # Welcome to the sicp-racket-journey wiki!
 
-***
-
 ## Done:
 1.1 The Elements of Programming 
 * 1.1.1 Expressions
@@ -12,9 +10,6 @@
 * 1.1.6 Conditional Expressions and Predicates
 * 1.1.7 Example: Square Roots by Newton’s Method
 * 1.1.8 Procedures as Black-Box Abstractions 
-
-
-***
 
 ## In progress:
 1.2 Procedures and the Processes They Generate 
